@@ -5,7 +5,8 @@ import http from "node:http";
 import { ROOT } from "./lib/common.mjs";
 
 const readme = fs.readFileSync(path.join(ROOT, "README.md"), "utf8");
-const forTheme = (theme) => readme.replace(/<picture>[\s\S]*?<img src="([^"]+)"([^>]*)><\/picture>/g, (_, src, rest) => `<img src="/${src.replace("-light.svg", `-${theme}.svg`)}"${rest}>`)
+const lightOnly = !readme.includes("<picture>");
+const forTheme = (theme) => lightOnly ? readme.replace(/src="profile\//g, `src="/profile/`).split(/\n\n/).map((b) => `<p>${b}</p>`).join("\n") : readme.replace(/<picture>[\s\S]*?<img src="([^"]+)"([^>]*)><\/picture>/g, (_, src, rest) => `<img src="/${src.replace("-light.svg", `-${theme}.svg`)}"${rest}>`)
   .split(/\n\n/).map((b) => `<p>${b}</p>`).join("\n");
 const html = `<!doctype html><meta charset="utf-8"><title>Profile preview</title>
 <style>body{margin:0;font:14px system-ui;background:#888}h2{margin:16px;color:#fff}
@@ -13,7 +14,7 @@ const html = `<!doctype html><meta charset="utf-8"><title>Profile preview</title
 .light{background:#fff}.dark{background:#0d1117}
 .pane p{margin:0 0 12px;line-height:0}img{display:inline-block;vertical-align:top}</style>
 <h2>Light</h2><div class="pane light">${forTheme("light")}</div>
-<h2>Dark</h2><div class="pane dark">${forTheme("dark")}</div>`;
+${lightOnly ? "" : `<h2>Dark</h2><div class="pane dark">${forTheme("dark")}</div>`}`;
 fs.mkdirSync(path.join(ROOT, "profile", "data"), { recursive: true });
 fs.writeFileSync(path.join(ROOT, "profile", "data", "preview.html"), html);
 

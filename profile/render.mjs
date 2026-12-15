@@ -35,7 +35,8 @@ if (face.placeholder) console.log(`No ${cfg.photo}: drawing a placeholder face. 
 const out = path.join(ROOT, "profile", "cards");
 fs.mkdirSync(out, { recursive: true });
 const written = [];
-for (const [tn, theme] of Object.entries(THEMES)) {
+const themes = cfg.themes ?? ["light", "dark"];   // ["light"] = light cards only
+for (const [tn, theme] of Object.entries(THEMES).filter(([k]) => themes.includes(k))) {
   const ctx = { cfg, data, theme, face, sample: data.sample };
   const jobs = {
     header: C.header(ctx), about: C.about(ctx), stack: C.stack(ctx), stats: C.stats(ctx), languages: C.languages(ctx), streak: C.streak(ctx),
@@ -52,7 +53,10 @@ const kb = (n) => (n / 1024).toFixed(0) + " KB";
 console.log(`Wrote ${written.length} SVGs, ${kb(written.reduce((a, [, n]) => a + n, 0))} total, biggest ${kb(Math.max(...written.map(([, n]) => n)))}.`);
 
 // ---- README.md -----------------------------------------------------------------------
-const pic = (name, alt, width) => `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><img src="profile/cards/${name}-light.svg" alt="${alt.replace(/"/g, "&quot;")}" width="${width}"></picture>`;
+const both = themes.length > 1;
+const pic = (name, alt, width) => !both
+  ? `<img src="profile/cards/${name}-${themes[0]}.svg" alt="${alt.replace(/"/g, "&quot;")}" width="${width}">`
+  : `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><img src="profile/cards/${name}-light.svg" alt="${alt.replace(/"/g, "&quot;")}" width="${width}"></picture>`;
 const a = (url, inner) => `<a href="${url}">${inner}</a>`;
 const lines = [
   pic("header", `${cfg.name}: ${cfg.role}, ${cfg.location}`, "100%"),
