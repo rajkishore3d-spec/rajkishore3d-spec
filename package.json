@@ -1,0 +1,19 @@
+{
+  "name": "rajkishore3d-spec-profile",
+  "private": true,
+  "type": "module",
+  "description": "Animated contribution-square profile cards for the GitHub profile README",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "cards": "node profile/render.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}
