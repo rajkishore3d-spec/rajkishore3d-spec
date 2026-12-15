@@ -8,6 +8,6 @@
 
 <img src="profile/cards/streak-light.svg" alt="Contribution graph with my longest streak" width="100%">
 
-<a href="https://github.com/rajkishore3d-spec"><img src="profile/cards/link-0-light.svg" alt="GitHub" width="23%"></a> <a href="https://www.linkedin.com/in/rajkishorekumar/"><img src="profile/cards/link-1-light.svg" alt="LinkedIn" width="23%"></a>
+<a href="https://github.com/rajkishore3d-spec"><img src="profile/cards/link-0-light.svg" alt="GitHub" width="23%"></a> <a href="https://www.linkedin.com/in/rajkishorekumar/"><img src="profile/cards/link-1-light.svg" alt="LinkedIn" width="23%"></a> <a href="https://rajkishoreportfolio.tech/"><img src="profile/cards/link-2-light.svg" alt="Portfolio" width="23%"></a>
 
 <img src="profile/cards/footer-light.svg" alt="git push origin main: everything up-to-date" width="100%">

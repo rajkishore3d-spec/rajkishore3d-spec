@@ -94,6 +94,11 @@
       "label": "LinkedIn",
       "url": "https://www.linkedin.com/in/rajkishorekumar/",
       "line": "linkedin"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://rajkishoreportfolio.tech/",
+      "line": "globe"
     }
   ]
 }
