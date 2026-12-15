@@ -1,2 +1,4 @@
 node_modules
 profile/data
+# the photo stays on this computer; only the coarse face-grid.json is committed
+profile/avatar.*

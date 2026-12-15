@@ -13,7 +13,7 @@ export async function header({ cfg, theme, face }) {
   const P = 9, fx = 40, fy = 28, rnd = rng(7);
   face.cells.forEach((c, i) => {
     const x = i % 40, y = (i / 40) | 0;
-    const idx = c.bg ? 0 : light ? 1 + Math.round((1 - c.t) * 5) : 1 + Math.round(c.t * 5); // shades flip with the theme
+    const idx = c.bg ? 0 : light ? 1 + Math.round((1 - c.t) * 5) : 1 + Math.round(Math.pow(c.t, 0.65) * 5); // shades flip with the theme
     const d = r1(Math.hypot(x - 19.5, y - 19.5) * 0.045 + rnd() * 0.3);
     body += `<rect class="pop" x="${fx + x * P}" y="${fy + y * P}" width="8" height="8" rx="2" fill="${sh[idx]}" style="animation-delay:${d}s"/>`;
   });
