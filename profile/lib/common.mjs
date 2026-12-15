@@ -10,9 +10,9 @@ export const ROOT = path.resolve(here, "..", "..");
 
 export const THEMES = {
   light: {
-    name: "light", card: "#FBF3EC", border: "#EAD3CC", text: "#1E0B0C", sub: "#7A5E5A",
-    ramp: ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
-    lang: ["#9A0B10", "#E1141A", "#F08A80", "#F7C6BF", "#CDB8B2"], white: 0.6,
+    name: "light", card: "#FFFFFF", border: "#D4D4D4", text: "#000000", sub: "#6B6B6B",
+    ramp: ["#EDEDED", "#C6C6C6", "#8A8A8A", "#3F3F3F", "#000000"],
+    lang: ["#000000", "#3F3F3F", "#8A8A8A", "#C6C6C6", "#DEDEDE"], white: 0.6,
   },
   dark: {
     name: "dark", card: "#140A0B", border: "#2E1A1C", text: "#FBF3EC", sub: "#A98F8B",

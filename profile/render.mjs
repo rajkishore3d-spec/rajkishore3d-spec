@@ -40,8 +40,9 @@ for (const [tn, theme] of Object.entries(THEMES).filter(([k]) => themes.includes
   const ctx = { cfg, data, theme, face, sample: data.sample };
   const jobs = {
     header: C.header(ctx), about: C.about(ctx), stack: C.stack(ctx), stats: C.stats(ctx), languages: C.languages(ctx), streak: C.streak(ctx),
-    "projects-heading": C.projectsHeading(ctx), footer: C.footer(ctx),
+    footer: C.footer(ctx),
   };
+  if (cfg.projects.length) jobs["projects-heading"] = C.projectsHeading(ctx);
   cfg.projects.forEach((p, i) => (jobs[`project-${i}`] = C.project(ctx, p)));
   cfg.links.forEach((l, i) => (jobs[`link-${i}`] = C.link(ctx, l)));
   for (const [name, p] of Object.entries(jobs)) {
@@ -64,7 +65,7 @@ const lines = [
   pic("stack", "Tools I use: " + cfg.stack.map((s) => s.name).join(", "), "100%"),
   `${pic("stats", "GitHub stats: commits, pull requests, issues, stars and repos", "49%")} ${pic("languages", "Language mix across my repos", "49%")}`,
   pic("streak", "Contribution graph with my longest streak", "100%"),
-  pic("projects-heading", "Projects", "100%"),
+  ...(cfg.projects.length ? [pic("projects-heading", "Projects", "100%")] : []),
   ...[0, 2].filter((i) => cfg.projects[i]).map((i) => [i, i + 1].filter((k) => cfg.projects[k]).map((k) => a(cfg.projects[k].url, pic(`project-${k}`, `${cfg.projects[k].name}: ${cfg.projects[k].description}`, "49%"))).join(" ")),
   cfg.links.map((l, i) => a(l.url, pic(`link-${i}`, l.label, "23%"))).join(" "),
   pic("footer", "git push origin main: everything up-to-date", "100%"),

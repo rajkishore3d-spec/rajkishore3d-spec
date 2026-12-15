@@ -4,65 +4,96 @@
   "role": "3D artist and Maya tool developer",
   "location": "India",
   "photo": "profile/avatar.png",
-  "themes": ["light"],
+  "themes": [
+    "light"
+  ],
   "about": [
-    { "message": "build an online store with Next.js and Cashfree", "date": "2026-12-08" },
-    { "message": "ship a license server for the Corvus Maya tools", "date": "2026-11-29" },
-    { "message": "go full-time as a freelance 3D artist", "date": "2026-10" },
-    { "message": "start my modelling showreel", "date": "2023" }
-  ],
-  "stack": [
-    { "name": "Maya", "line": "cube" },
-    { "name": "ZBrush", "line": "sculpt" },
-    { "name": "Substance", "line": "drop" },
-    { "name": "Blender", "slug": "siBlender" },
-    { "name": "Photoshop", "line": "layers" },
-    { "name": "Python", "slug": "siPython" },
-    { "name": "JavaScript", "slug": "siJavascript" },
-    { "name": "TypeScript", "slug": "siTypescript" },
-    { "name": "React", "slug": "siReact" },
-    { "name": "Next.js", "slug": "siNextdotjs" },
-    { "name": "Node.js", "slug": "siNodedotjs" },
-    { "name": "Cloudflare", "slug": "siCloudflare" },
-    { "name": "PostgreSQL", "slug": "siPostgresql" },
-    { "name": "WordPress", "slug": "siWordpress" },
-    { "name": "Git", "slug": "siGit" },
-    { "name": "GitHub", "slug": "siGithub" }
-  ],
-  "projects": [
     {
-      "name": "Virtual Drive Bridge",
-      "url": "https://marketplace.thecorvusstudio.com/products/virtual-drive-bridge",
-      "description": "Resolves cloud-drive paths in Maya and 3ds Max to a fast local cache.",
-      "language": "Python",
-      "tags": ["Maya", "3ds Max", "C++"]
+      "message": "go full-time as a freelance 3D artist",
+      "date": "2026-10"
     },
     {
-      "name": "CorvusGLTF",
-      "url": "https://marketplace.thecorvusstudio.com/products/corvus-gltf",
-      "description": "glTF and GLB exporter for Maya with materials, hierarchy and licensing.",
-      "language": "Python",
-      "tags": ["Maya", "glTF", "PBR"]
-    },
-    {
-      "name": "Corvus Marketplace",
-      "url": "https://marketplace.thecorvusstudio.com",
-      "description": "Store and licensing for the Corvus tools, on Cloudflare Workers and D1.",
-      "language": "TypeScript",
-      "tags": ["Next.js", "Cloudflare", "D1"]
-    },
-    {
-      "name": "Corvus Studio",
-      "url": "https://thecorvusstudio.com",
-      "description": "The studio website with an admin hub, built with Next.js and three.js.",
-      "language": "TypeScript",
-      "tags": ["Next.js", "three.js", "Workers"]
+      "message": "start my modelling showreel",
+      "date": "2023"
     }
   ],
+  "stack": [
+    {
+      "name": "Maya",
+      "line": "cube"
+    },
+    {
+      "name": "ZBrush",
+      "line": "sculpt"
+    },
+    {
+      "name": "Substance",
+      "line": "drop"
+    },
+    {
+      "name": "Blender",
+      "slug": "siBlender"
+    },
+    {
+      "name": "Photoshop",
+      "line": "layers"
+    },
+    {
+      "name": "Python",
+      "slug": "siPython"
+    },
+    {
+      "name": "JavaScript",
+      "slug": "siJavascript"
+    },
+    {
+      "name": "TypeScript",
+      "slug": "siTypescript"
+    },
+    {
+      "name": "React",
+      "slug": "siReact"
+    },
+    {
+      "name": "Next.js",
+      "slug": "siNextdotjs"
+    },
+    {
+      "name": "Node.js",
+      "slug": "siNodedotjs"
+    },
+    {
+      "name": "Cloudflare",
+      "slug": "siCloudflare"
+    },
+    {
+      "name": "PostgreSQL",
+      "slug": "siPostgresql"
+    },
+    {
+      "name": "WordPress",
+      "slug": "siWordpress"
+    },
+    {
+      "name": "Git",
+      "slug": "siGit"
+    },
+    {
+      "name": "GitHub",
+      "slug": "siGithub"
+    }
+  ],
+  "projects": [],
   "links": [
-    { "label": "GitHub", "url": "https://github.com/rajkishore3d-spec", "slug": "siGithub" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/rajkishorekumar/", "line": "linkedin" },
-    { "label": "Studio", "url": "https://thecorvusstudio.com", "line": "globe" },
-    { "label": "Marketplace", "url": "https://marketplace.thecorvusstudio.com", "line": "store" }
+    {
+      "label": "GitHub",
+      "url": "https://github.com/rajkishore3d-spec",
+      "slug": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/rajkishorekumar/",
+      "line": "linkedin"
+    }
   ]
 }
